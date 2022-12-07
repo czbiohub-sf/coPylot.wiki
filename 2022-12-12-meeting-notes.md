@@ -9,6 +9,7 @@
 ## Agenda
 
 - [ ] Renaming efforts
+- [ ] Define scope of meeting
 
 
 ## TODO
