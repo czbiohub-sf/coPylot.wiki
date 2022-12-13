@@ -9,7 +9,7 @@
 ## Agenda
 
 - [ ] Renaming efforts
-- [ ] Define scope of meeting
+- [X] Define scope of meeting
 - [ ] #109 PySpin Camera Adapter
 - [ ] #108 PyVCAM Camera Adapter
 
