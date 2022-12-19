@@ -11,6 +11,7 @@
 - [ ] #108 PyVCAM Camera Adapter
 - [ ] #136 Define base classed which device classes must inherit
 - [ ] Renaming efforts
+- [ ] Structure of this meeting - how can we promote inter-project discussions?
 
 
 ## TODO
