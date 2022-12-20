@@ -9,9 +9,10 @@
 
 - [ ] #132 Basler boost boA5328-100cm device adaptors and #109 PySpin Camera Adapter, PyCameras
 - [ ] #108 PyVCAM Camera Adapter
-- [ ] #136 Define base classed which device classes must inherit
+- [X] #136 Define base classed which device classes must inherit
 - [ ] Renaming efforts
-- [ ] Structure of this meeting - how can we promote inter-project discussions?
+- [X] Structure of this meeting - how can we promote inter-project discussions?
 
 
 ## TODO
+
