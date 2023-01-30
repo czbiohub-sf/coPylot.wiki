@@ -7,7 +7,7 @@
 
 ## Agenda
 
-- [ ] #138 HW: Folder restructuring (Ivan, Keith, AhmetCan) 
+- [X] #138 HW: Folder restructuring (Ivan, Keith, AhmetCan) 
 - [ ] photo-manipulation control
 - [ ] #137 HW: VT-iSIM AOTF (AhmetCan, Rachel, Adrian)
 - [ ] #108 PyVCAM Camera Adapter (AhmetCan, Ivan)
@@ -15,3 +15,7 @@
 
 ## TODO
 
+- AhmetCan talk to Robby/Emily/Chris about valve and pump controlling code.
+- AhmetCan contact Greg Courville regarding Basler camera adaptor (include Ed in reviews)
+- RPi Camera
+- photo-manipulation project parts list will be send by Ed. 
