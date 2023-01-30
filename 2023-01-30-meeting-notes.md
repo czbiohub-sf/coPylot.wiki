@@ -7,10 +7,10 @@
 
 ## Agenda
 
-- [ ] #138 HW: Folder restructuring(Ivan, Keith, AhmetCan) 
-- [ ] #137 HW: VT-iSIM AOTF(AhmetCan, Rachel, Adrian)
-- [ ] #108 PyVCAM Camera Adapter(AhmetCan, Ivan)
-- [ ] #132 Basler boost boA5328-100cm device adaptors, PyCameras(Yang, and more?)
+- [ ] #138 HW: Folder restructuring (Ivan, Keith, AhmetCan) 
+- [ ] #137 HW: VT-iSIM AOTF (AhmetCan, Rachel, Adrian)
+- [ ] #108 PyVCAM Camera Adapter (AhmetCan, Ivan)
+- [ ] #132 Basler boost boA5328-100cm device adaptors, PyCameras (Yang, and more?)
 
 ## TODO
 
