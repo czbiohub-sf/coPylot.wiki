@@ -9,7 +9,7 @@
 
 ## Agenda
 
-- [ ]
+- [ ] AVT Camera [#142](https://github.com/czbiohub/coPylot/pull/142) (Ilakkiyan, AhmetCan)
 
 ## TODO
 
