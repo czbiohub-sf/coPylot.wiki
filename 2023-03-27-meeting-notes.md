@@ -11,3 +11,6 @@ N/A
 - [ ] Structure of mantis repo - synchronizing acquisition software across dragonfly, mantis, falcon, and iSIM? (Ivan)
 
 ## TODO
+
+- Look further into Vortran DLLs (Ed, AhmetCan)
+-
