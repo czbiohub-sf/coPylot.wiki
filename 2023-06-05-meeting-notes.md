@@ -13,5 +13,5 @@
 
 - Ed will create two separate issues to discuss contents of camera and mirror abstract classes
 - Keith will create an issue to find out multi-well plate interpolation code pieces from different teams
-- Ilakkiyan will create an issue to discuss which simple hardware related image processing code pieces can be migrated to coPylot from ulc-malariascope
+- Ilakkiyan will create an issue to discuss which simple hardware related image processing code pieces can be migrated to coPylot from `ulc-malaria-scope`
 - 
