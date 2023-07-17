@@ -11,6 +11,7 @@
 - [ ] Implement the abstract class for cameras #166  (AhmetCan)
 - [ ] Implement the abstract class for the mirror #167 (Ed)
 - [ ] Implement the abstract class for stages. #173 (Ed)
+- [ ] Determine appropriate abstract data-reading method for the camera base class #174  (Keith)
 - [ ] 
 
 ## TODO
